@@ -1,0 +1,4 @@
+Added Component: Designator=U3(SOIC127P599X175-8N)
+Added Component: Designator=U4(SOIC127P599X175-8N)
+Added Member To Class: ClassName=Schematics Member=Component U3 TJA1050
+Added Member To Class: ClassName=Schematics Member=Component U4 TJA1050
