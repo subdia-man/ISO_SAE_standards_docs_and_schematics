@@ -1,0 +1,76 @@
+
+
+
+
+PA1 - output - pin2 - C1 Column1 (Keys 1, 4, 7, *)
+PA2 - output - pin3 - C2 Column2 (Keys 2, 5, 8, 0)
+PA3 - output - pin4 - C3 Column3 (Keys 3, 6, 9, #)
+PA4 - output - pin5 - C4 Column4 (Keys A, B, C, D)
+
+PB4 - input - pin6 - R1 Row1 (Keys 1, 2, 3, A)
+PB5 - input - pin7 - R2 Row2 (Keys 4, 5, 6, B)
+PB6 - input - pin8 - R3 Row3 (Keys 7, 8, 9, C)
+PB7 - input - pin9 - R4 Row4 (Keys *, 0, #, D)
+
+#include "stm32f1xx_hal.h"
+
+// Пины для строк (выходы) и столбцов (входы с подтяжкой)
+#define R1 PA1  // Строка 1 -> PA4
+#define R2 PA2  // Строка 2 -> PA5
+#define R3 PA3  // Строка 3 -> PA6
+#define R4 PA4  // Строка 4 -> PA7
+
+#define C1 PB4  // Столбец 1 -> PB4
+#define C2 PB5  // Столбец 2 -> PB5
+#define C3 PB6  // Столбец 3 -> PB6
+#define C4 PB7  // Столбец 4 -> PB7
+
+void init_keypad(void) {
+    HAL_GPIO_WritePin(R1_GPIO_Port, R1_Pin, GPIO_PIN_RESET); // Активируем строку R1 (низкий)
+    HAL_GPIO_WritePin(R2_GPIO_Port, R2_Pin, GPIO_PIN_RESET); // Активна R2
+    HAL_GPIO_WritePin(R3_GPIO_Port, R3_Pin, GPIO_PIN_RESET); // Активна R3
+    HAL_GPIO_WritePin(R4_GPIO_Port, R4_Pin, GPIO_PIN_RESET); // Активна R4
+
+    HAL_GPIO_WritePin(C1_GPIO_Port, C1_Pin, GPIO_PIN_SET); // Подтяжка столбца C1 (высокий)
+    HAL_GPIO_WritePin(C2_GPIO_Port, C2_Pin, GPIO_PIN_SET); // Подтяжка столбца C2 (высокий)
+    HAL_GPIO_WritePin(C3_GPIO_Port, C3_Pin, GPIO_PIN_SET); // Подтяжка столбца C3 (высокий)
+    HAL_GPIO_WritePin(C4_GPIO_Port, C4_Pin, GPIO_PIN_SET); // Подтяжка столбца C4 (высокий)
+}
+
+char read_keypad(void) {
+    char key = 0;
+
+    // Активируем одну строку за другой
+    HAL_GPIO_WritePin(R1_GPIO_Port, R1_Pin, GPIO_PIN_RESET);
+    if (HAL_GPIO_ReadPin(C1_GPIO_Port, C1_Pin) == GPIO_PIN_RESET) key = '1';
+    HAL_GPIO_WritePin(R1_GPIO_Port, R1_Pin, GPIO_PIN_SET);
+
+    HAL_GPIO_WritePin(R2_GPIO_Port, R2_Pin, GPIO_PIN_RESET);
+    if (HAL_GPIO_ReadPin(C2_GPIO_Port, C2_Pin) == GPIO_PIN_RESET) key = '2';
+    HAL_GPIO_WritePin(R2_GPIO_Port, R2_Pin, GPIO_PIN_SET);
+
+    HAL_GPIO_WritePin(R3_GPIO_Port, R3_Pin, GPIO_PIN_RESET);
+    if (HAL_GPIO_ReadPin(C3_GPIO_Port, C3_Pin) == GPIO_PIN_RESET) key = '3';
+    HAL_GPIO_WritePin(R3_GPIO_Port, R3_Pin, GPIO_PIN_SET);
+
+    HAL_GPIO_WritePin(R4_GPIO_Port, R4_Pin, GPIO_PIN_RESET);
+    if (HAL_GPIO_ReadPin(C4_GPIO_Port, C4_Pin) == GPIO_PIN_RESET) key = '4';
+    HAL_GPIO_WritePin(R4_GPIO_Port, R4_Pin, GPIO_PIN_SET);
+
+    return key;
+}
+
+int main(void) {
+    HAL_Init();
+    SystemClock_Config();
+    init_keypad();
+
+    while (1) {
+        char key = read_keypad();
+        if (key != 0) {
+            // Обрабатываем нажатую клавишу
+            printf("Нажата: %c\n", key);
+        }
+        HAL_Delay(10); // Задержка для устранения дребезга
+    }
+}
