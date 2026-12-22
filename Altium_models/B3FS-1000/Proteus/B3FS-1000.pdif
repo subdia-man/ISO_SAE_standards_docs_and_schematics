@@ -1,0 +1,160 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "B3FS-1000"
+   (description "Switch Tactile N.O. SPST Flat Plunger Gull Wing 0.05A 24VDC 0.98N SMD Bag")
+   (family "ANA")
+   (package "B3FS1000")
+   (attribute "Datasheet Link" "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3fs.pdf")
+   (attribute "Geometry.Height" "3.3mm")
+   (attribute "Manufacturer_Name" "Aratas")
+   (attribute "Manufacturer_Part_Number" "B3FS-1000")
+   (attribute "Mouser Part Number" "653-B3FS-1000")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Omron-Electronics/B3FS-1000?qs=0w99tykdtPLYKc0K5k%252BuQA%3D%3D")
+   (attribute "Arrow Part Number" "B3FS-1000")
+   (attribute "Arrow Price/Stock" "https://www.arrow.com/en/products/b3fs-1000/omron.html?utm_currency=USD&region=europe")
+   (gate
+    (symbol "B3FS-1000")
+    (pin "COM_1" 1 PS)
+    (pin "COM_2" 2 PS)
+    (pin "NO_1" 3 PS)
+    (pin "NO_2" 4 PS)
+   )
+  )
+  (symbol "B3FS-1000"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (circle (pt 240 -100) (pt 200 -100))
+   )
+   (graphic
+    (stroke 10)
+    (circle (pt 400 -100) (pt 360 -100))
+   )
+   (graphic
+    (stroke 10)
+    (path (pt 100 -200) (pt 100 0))
+   )
+   (graphic
+    (stroke 10)
+    (path (pt 100 -100) (pt 200 -100))
+   )
+   (graphic
+    (stroke 10)
+    (path (pt 400 -100) (pt 500 -100))
+   )
+   (graphic
+    (stroke 10)
+    (path (pt 500 -200) (pt 500 0))
+   )
+   (graphic
+    (stroke 10)
+    (path (pt 240 -90) (pt 330 0))
+   )
+   (terminal
+    (body (symbol "PINSHORT") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 140 10) (rot 0) (just MIDDLE LEFT) (visible false))
+    (number (pt 60 10) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PINSHORT") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 140 10) (rot 0) (just MIDDLE LEFT) (visible false))
+    (number (pt 60 10) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PINSHORT") (pt 600 0) (rot 0) (mir X) (visible true))
+    (name (pt 140 10) (rot 0) (just MIDDLE LEFT) (visible false))
+    (number (pt 60 10) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PINSHORT") (pt 600 -200) (rot 0) (mir X) (visible true))
+    (name (pt 140 10) (rot 0) (just MIDDLE LEFT) (visible false))
+    (number (pt 60 10) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "B3FS1000"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -3.15 3.15)
+      (pt 3.15 3.15)
+      (pt 3.15 -3.15)
+      (pt -3.15 -3.15)
+      (pt -3.15 3.15))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -5.8 4.15)
+      (pt 5.8 4.15)
+      (pt 5.8 -4.15)
+      (pt -5.8 -4.15)
+      (pt -5.8 4.15))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -2.5 3.15)
+      (pt 2.5 3.15))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -2.5 -3.15)
+      (pt 2.5 -3.15))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -3.15 -1)
+      (pt -3.15 1))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt 3.15 -1)
+      (pt 3.15 1))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt 5.3 -2.3)
+      (arc (pt 5.300 -2.300) (pt 5.300 -2.400) (pt 5.500 -2.200) (start 180.0) (sweep 180.0))
+      (pt 5.5 -2.3)
+      (arc (pt 5.500 -2.300) (pt 5.300 -2.400) (pt 5.500 -2.200) (start 180.0) (sweep .0))
+      (pt 5.3 -2.3))))
+   (leg 1 (pt 4.000 -2.250) (padstack 0))
+   (leg 2 (pt -4.000 -2.250) (padstack 0))
+   (leg 3 (pt 4.000 2.250) (padstack 0))
+   (leg 4 (pt -4.000 2.250) (padstack 0))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 1.400 1.600 0 0 0.000))
+   )
+   (model "B3FS-1000.stp"
+    (euler 0 0 90)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

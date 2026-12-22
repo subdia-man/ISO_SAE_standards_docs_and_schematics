@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'B3FS_1000'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Aratas", "B3FS-1000" (!) = "", "B3FS1000", "Other", "653-B3FS-1000", "https://www.mouser.co.uk/ProductDetail/Omron-Electronics/B3FS-1000?qs=0w99tykdtPLYKc0K5k%252BuQA%3D%3D", "B3FS-1000", "https://www.arrow.com/en/products/b3fs-1000/omron.html?utm_currency=USD&region=europe", "Switch Tactile N.O. SPST Flat Plunger Gull Wing 0.05A 24VDC 0.98N SMD Bag", "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3fs.pdf", "3.3 mm"
+END_PART
+
+END.

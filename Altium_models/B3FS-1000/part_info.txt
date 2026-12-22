@@ -1,0 +1,9 @@
+Manufacturer=Aratas
+PartNumber=B3FS-1000
+PartCategory=Switch (4-Pin Push)
+PackageCategory=Other
+PinCount=4
+Version=1.3
+Released=2019-05-28 13:57:55
+Downloaded=2026-12-22 10:53:54
+3D=Y

@@ -1,0 +1,45 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "309647/2173025/2.50/4/4/1"
+.Creator "SamacSys ECAD Model B3FS-1000"
+.Number "B3FS-1000"
+	..Name "B3FS-1000"
+		...Default
+	..Label "B3FS-1000"
+		...Default
+	..Desc "Switch Tactile N.O. SPST Flat Plunger Gull Wing 0.05A 24VDC 0.98N SMD Bag"
+	..RefPrefix "S"
+	..TopCell "B3FS1000"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Aratas",	"Text"
+	..Prop "Manufacturer_Part_Number",	"B3FS-1000",	"Text"
+	..Prop "Mouser Part Number",	"653-B3FS-1000",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.co.uk/ProductDetail/Omron-Electronics/B3FS-1000?qs=0w99tykdtPLYKc0K5k%252BuQA%3D%3D",	"Text"
+	..Prop "Arrow Part Number",	"B3FS-1000",	"Text"
+	..Prop "Arrow Price/Stock",	"https://www.arrow.com/en/products/b3fs-1000/omron.html?utm_currency=USD&region=europe",	"Text"
+	..Prop "Description",	"Switch Tactile N.O. SPST Flat Plunger Gull Wing 0.05A 24VDC 0.98N SMD Bag",	"Text"
+	..Prop "Datasheet Link",	"https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3fs.pdf",	"Text"
+	..Prop "Height",	"3.3",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+		...SwapID	"P2"
+		...SwapID	"P3"
+	..Symbol	"SamacSys:B3FS-1000"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"COM_1"
+			....PinName	"COM_2"
+			....PinName	"NO_1"
+			....PinName	"NO_2"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
+			....PinNumber	"3"
+			....PinNumber	"4"

@@ -1,0 +1,33 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model B3FS-1000
+#/309647/2173025/2.50/4/4/Switch (4-Pin Push)
+DEF B3FS-1000 S 0 30 Y Y 1 F N
+F0 "S" 500 250 50 H V L CNN
+F1 "B3FS-1000" 500 150 50 H V L CNN
+F2 "B3FS1000" 500 50 50 H I L CNN
+F3 "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3fs.pdf" 500 -50 50 H I L CNN
+F4 "Switch Tactile N.O. SPST Flat Plunger Gull Wing 0.05A 24VDC 0.98N SMD Bag" 500 -150 50 H I L CNN "Description"
+F5 "3.3" 500 -250 50 H I L CNN "Height"
+F6 "Aratas" 500 -350 50 H I L CNN "Manufacturer_Name"
+F7 "B3FS-1000" 500 -450 50 H I L CNN "Manufacturer_Part_Number"
+F8 "653-B3FS-1000" 500 -550 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Omron-Electronics/B3FS-1000?qs=0w99tykdtPLYKc0K5k%252BuQA%3D%3D" 500 -650 50 H I L CNN "Mouser Price/Stock"
+F10 "B3FS-1000" 500 -750 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/b3fs-1000/omron.html?utm_currency=USD&region=europe" 500 -850 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X ~ 1 0 0 100 R 50 50 0 0 P
+X ~ 2 0 -200 100 R 50 50 0 0 P
+X ~ 3 600 0 100 L 50 50 0 0 P
+X ~ 4 600 -200 100 L 50 50 0 0 P
+P 2 0 1 6 100 -200 100 0 N
+P 2 0 1 6 100 -100 200 -100 N
+P 2 0 1 6 400 -100 500 -100 N
+P 2 0 1 6 500 -200 500 0 N
+P 2 0 1 6 240 -90 330 0 N
+C 220 -100 20 0 1 10 N
+C 380 -100 20 0 1 10 N
+ENDDRAW
+ENDDEF
+#
+#End Library

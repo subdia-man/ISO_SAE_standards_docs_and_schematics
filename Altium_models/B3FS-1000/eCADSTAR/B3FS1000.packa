@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "B3FS-1000"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2019-05-28-13:57:55)
+    (mountForm default
+        (footprintRef "B3FS1000")
+        (spec "System")
+    )
+)
