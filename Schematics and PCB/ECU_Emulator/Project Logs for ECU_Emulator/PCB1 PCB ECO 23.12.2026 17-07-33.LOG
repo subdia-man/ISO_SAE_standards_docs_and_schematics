@@ -1,0 +1,54 @@
+Added Component: Designator=P8(HDR1X12)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=P9(HDR1X4)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3V3 Pin=P9-1
+Added Pin To Net: NetName=GND Pin=P9-4
+Added Pin To Net: NetName=Extend1 Pin=P8-1
+Added Pin To Net: NetName=Extend1 Pin=U1-10
+Added Net: Name=Extend1
+Added Pin To Net: NetName=Extend2 Pin=P8-2
+Added Pin To Net: NetName=Extend2 Pin=U1-11
+Added Net: Name=Extend2
+Added Pin To Net: NetName=Extend3 Pin=P8-3
+Added Pin To Net: NetName=Extend3 Pin=U1-24
+Added Net: Name=Extend3
+Added Pin To Net: NetName=Extend4 Pin=P8-4
+Added Pin To Net: NetName=Extend4 Pin=U1-25
+Added Net: Name=Extend4
+Added Pin To Net: NetName=Extend5 Pin=P8-5
+Added Pin To Net: NetName=Extend5 Pin=U1-37
+Added Net: Name=Extend5
+Added Pin To Net: NetName=Extend6 Pin=P8-6
+Added Pin To Net: NetName=Extend6 Pin=U1-38
+Added Net: Name=Extend6
+Added Pin To Net: NetName=Extend7 Pin=P8-7
+Added Pin To Net: NetName=Extend7 Pin=U1-39
+Added Net: Name=Extend7
+Added Pin To Net: NetName=Extend8 Pin=P8-8
+Added Pin To Net: NetName=Extend8 Pin=U1-40
+Added Net: Name=Extend8
+Added Pin To Net: NetName=Extend9 Pin=P8-9
+Added Pin To Net: NetName=Extend9 Pin=U1-51
+Added Net: Name=Extend9
+Added Pin To Net: NetName=Extend10 Pin=P8-10
+Added Pin To Net: NetName=Extend10 Pin=U1-52
+Added Net: Name=Extend10
+Added Pin To Net: NetName=Extend11 Pin=P8-11
+Added Pin To Net: NetName=Extend11 Pin=U1-53
+Added Net: Name=Extend11
+Added Pin To Net: NetName=Extend12 Pin=P8-12
+Added Pin To Net: NetName=Extend12 Pin=U1-2
+Added Net: Name=Extend12
+Added Pin To Net: NetName=SWCLK Pin=P9-3
+Added Pin To Net: NetName=SWCLK Pin=U1-49
+Added Net: Name=SWCLK
+Added Pin To Net: NetName=SWDIO Pin=P9-2
+Added Pin To Net: NetName=SWDIO Pin=U1-46
+Added Net: Name=SWDIO
+Added Member To Class: ClassName=Schematics Member=Component P8 Extend
+Added Member To Class: ClassName=Schematics Member=Component P9 Debug
