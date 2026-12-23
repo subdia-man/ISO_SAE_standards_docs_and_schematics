@@ -1,0 +1,6 @@
+Added Component: Designator=MOD1(MOD_STEPUP_5V_12V)
+Added Pin To Net: NetName=+12V Pin=MOD1-1
+Added Pin To Net: NetName=GND Pin=MOD1-2
+Added Pin To Net: NetName=GND Pin=MOD1-3
+Added Pin To Net: NetName=+5V Pin=MOD1-4
+Added Member To Class: ClassName=Schematics Member=Component MOD1 STEPUP_5V_12V
