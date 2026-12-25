@@ -1,0 +1,48 @@
+# Free Digital Asset Commercial License (Anti-Paywall & Auto-Revocation)
+
+**Version 1.9**
+
+### IMPORTANT NOTICE: ACCEPTANCE UPON DOWNLOAD
+By downloading, accessing, copying, displaying, or using this 3D model or any associated digital files, you explicitly accept and agree to be bound by all terms and conditions of this License. If you do not agree to these terms, do not download or use this asset.
+
+---
+
+### 1. Disclaimer of Warranties & No Warranty of Non-Infringement
+This 3D asset is provided "as is," without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement. The Creator makes no representation, warranty, or guarantee that this asset is free of third-party copyrights, trademarks, patents, or other proprietary rights.
+
+### 2. Grant of License & Commercial Use
+The Creator grants you a non-exclusive, worldwide, royalty-free license to use, modify, integrate, and commercially exploit this 3D model. Commercial use is explicitly permitted, including:
+* Rendered images, animations, visual effects, and advertising.
+* Video games, interactive media, and software applications.
+* Manufactured physical goods and commercial 3D prints sold for profit.
+
+### 3. Mandatory Free Digital Redistribution Rules
+If you host, mirror, share, or redistribute the **digital asset files**, access must be made available to end users completely free of charge. Prohibited practices include:
+* **Direct Fees:** Selling digital asset files or charging download, viewing, or access fees.
+* **Memberships & Subscriptions:** Restricting digital files behind subscription tiers or membership platforms (e.g., Patreon, Fanbox, SubscribeStar, Boosty).
+* **VIP & Tiered Access:** Offering digital files as paid perks, VIP bonuses, or paid early access.
+* **Virtual Currencies & Points:** Requiring virtual coins, site credits, activity points, gems, or invite thresholds to unlock or download files.
+
+### 4. Definition of Redistribution (Model Modifications & Translations)
+For the purposes of this License, **Redistribution** strictly includes, but is not limited to:
+* **3D Model Modifications:** Any major or minor edit, mesh modification, format conversion, retopology, re-rigging, re-texturing, or adaptation of the 3D model.
+* **Language Translations:** Any major or minor translation of associated documentation, license text, file metadata, or embedded text into other languages.
+
+All such modified files, conversions, and translations are classified as digital redistributions of the asset and remain fully bound by Section 3. They must be made available completely free of charge.
+
+### 5. Commercial Exemption vs. File Redistribution
+* **Permitted Commercial Use:** Selling final products or media that incorporate or render the model (e.g., a compiled video game, film, or physical print) is permitted and does not violate Section 3.
+* **Restricted File Distribution:** Distributing standalone, raw, converted, translated, or modified digital model files remains strictly bound by Section 3 and Section 4.
+
+### 6. Full Assumption of Liability & Indemnification
+You (the Licensee) explicitly assume 100% of all risks, legal liabilities, financial obligations, and damages arising from downloading, using, printing, selling, modifying, or redistributing this asset. If your use, commercial exploitation, or redistribution results in third-party claims, trademark disputes, copyright lawsuits, legal expenses, or regulatory action, you agree to defend, indemnify, and hold harmless the Creator from all associated legal fees, judgments, and costs.
+
+### 7. Automatic Revocation & Termination
+Any breach or failure to comply with any term or condition of this License (including, without limitation, placing digital files, modified models, or translations behind paywalls, VIP tiers, or point systems) shall **automatically and immediately terminate all rights granted to you hereunder**. 
+
+Upon automatic termination:
+* All licenses granted under Sections 2 and 5 are voided immediately.
+* Any continued hosting, distribution, display, modification, or commercial exploitation of the asset or derivative works by you constitutes **immediate, intentional copyright infringement** under applicable copyright law.
+
+### 8. License Retention
+All public redistributions of digital files must include an unmodified copy of this license text.
