@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=+3V3 Pin=C24-1
+Removed Pin From Net: NetName=+3V3 Pin=C25-1
+Removed Pin From Net: NetName=+3V3 Pin=D3-2
+Removed Pin From Net: NetName=+3V3 Pin=P5-1
+Change Component Designator: OldDesignator=Reset NewDesignator=Button
+Added Pin To Net: NetName=NetC24_1 Pin=C24-1
+Added Pin To Net: NetName=NetC24_1 Pin=C25-1
+Added Pin To Net: NetName=NetC24_1 Pin=D3-2
+Added Pin To Net: NetName=NetC24_1 Pin=P5-1
+Added Net: Name=NetC24_1
